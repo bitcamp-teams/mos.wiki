@@ -1,0 +1,5 @@
+- 노션 : https://bit.ly/3TnjRv6
+- 트렐로 : http://bit.ly/3P8Rs9k
+- 피그잼 (flow chart) : https://bit.ly/3wHIcTt
+- 피그마 (ui design) : https://bit.ly/3wGJbTS
+- github repo : https://github.com/bitcamp-teams/it-crowd
